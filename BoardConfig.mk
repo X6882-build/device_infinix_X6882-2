@@ -161,7 +161,6 @@ BOARD_ODMIMAGE_EROFS_COMPRESS_HINTS := $(CONFIGS_PATH)/erofs_compress_hints.txt
 
 # Platform
 TARGET_BOARD_PLATFORM := mt6789
-BOARD_HAS_MTK_HARDWARE := true
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/configs/properties/system.prop
