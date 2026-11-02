@@ -111,6 +111,7 @@ ro.vendor.mtk_gps_support=1
 ro.vendor.mtk_log_hide_gps=0
 
 # Graphics
+debug.hwui.initialize_gl_always=1
 debug.graphics.game_default_frame_rate.disabled=true
 graphics.gpu.profiler.support=true
 ro.hardware.egl=mali
