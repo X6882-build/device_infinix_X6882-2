@@ -113,6 +113,7 @@ ro.vendor.mtk_log_hide_gps=0
 debug.hwui.initialize_gl_always=1
 debug.graphics.game_default_frame_rate.disabled=true
 graphics.gpu.profiler.support=true
+persist.vendor.sys.pq.disp.aal.bypass=1
 ro.hardware.egl=mali
 ro.hardware.gralloc=common
 ro.hardware.hwcomposer=mtk_common
