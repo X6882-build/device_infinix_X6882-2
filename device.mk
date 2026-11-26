@@ -443,6 +443,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek \
     hardware/mediatek/libmtkperf_client \
     hardware/mediatek/libaedv \
+    hardware/mediatek/wlan/wifi_hal \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/google/interfaces \
     hardware/google/pixel \
@@ -504,11 +505,14 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
 $(call soong_config_set,wpa_supplicant_8,wifi_disable_wpa_version_3,true)
 PRODUCT_PACKAGES += \
-    libwifi-hal-wrapper \
+    libwifi-hal-mediatek:64 \
     android.hardware.wifi-service \
     wlan_assistant \
     wpa_supplicant \
     hostapd
+
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
 
 $(call soong_config_set_bool,wpa_supplicant_8,wifi_disable_multi_akm,true)
 
