@@ -1992,3 +1992,4 @@ vendor/etc/init/init.wlan_drv.rc
 vendor/etc/wfd_source_capability.csv
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
+vendor/lib64/libwpa_client.so
