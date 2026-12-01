@@ -1983,4 +1983,8 @@ vendor/etc/wfd_source_capability.csv
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
+<<<<<<< HEAD
 vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
+=======
+vendor/lib64/libwpa_client.so
+>>>>>>> e102c17 (X6882: Pull in libwpa_client)
