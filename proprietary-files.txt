@@ -1987,9 +1987,6 @@ vendor/etc/init/tetheroffloadservice.rc
 vendor/lib64/libforkexecwrap.so
 vendor/lib64/libifcutils_mtk.so
 
-# TNE
-vendor/lib64/libtneclient.so
-
 # Wi-Fi
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/wfd_source_capability.csv
