@@ -4,7 +4,7 @@
 dpm.img;AB
 gz.img;AB
 logo.bin:logo.img;AB
-lk.bin:lk.img;AB
+lk.img;AB|7aa8c53fcd6e3bc7b41fad3a415c15fa3e1161df
 mcupm.img;AB
 md1img.img;AB
 pi_img.img;AB
