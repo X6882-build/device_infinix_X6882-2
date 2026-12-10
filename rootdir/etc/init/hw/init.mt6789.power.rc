@@ -173,6 +173,14 @@ on property:sys.boot_completed=1
     # Configure DVFS
     write /sys/kernel/ged/hal/dvfs_margin_value 130
 
+    # PowerHAL
+    chown system system /sys/kernel/ged/hal/custom_boost_gpu_freq
+    chmod 0664 /sys/kernel/ged/hal/custom_boost_gpu_freq
+    chown system system /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+    chmod 0664 /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+    chown system system /sys/devices/system/cpu/cpufreq/policy6/scaling_min_freq
+    chmod 0664 /sys/devices/system/cpu/cpufreq/policy6/scaling_min_freq
+
     # Enable PowerHAL hint processing
     setprop vendor.powerhal.init 1
 
