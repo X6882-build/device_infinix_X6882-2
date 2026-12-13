@@ -9,13 +9,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common Lineage stuff.
 TARGET_DISABLE_EPPE := true
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
 # Inherit from X6882 device
 $(call inherit-product, device/infinix/X6882/device.mk)
 
 BOARD_VENDOR := Infinix
-PRODUCT_NAME := lineage_X6882
+PRODUCT_NAME := infinity_X6882
 PRODUCT_DEVICE := X6882
 PRODUCT_MANUFACTURER := INFINIX
 PRODUCT_BRAND := Infinix
@@ -29,3 +29,8 @@ BUILD_FINGERPRINT := Infinix/X6882-OP/Infinix-X6882:14/UP1A.231005.007/260710V16
 # Time
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
 
+# Maintainer Name
+INFINITY_MAINTAINER := "jvaswb"
+
+# Whether Including Google Apps
+WITH_GAPPS := false
