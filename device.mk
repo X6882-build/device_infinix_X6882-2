@@ -519,6 +519,10 @@ $(call soong_config_set_bool,wpa_supplicant_8,wifi_disable_multi_akm,true)
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
 
+# Mali r54p1 userspace shim
+PRODUCT_PACKAGES += \
+    libmali_vendor
+
 # Touch firmware for recovery ramdisk
 PRODUCT_COPY_FILES += \
     vendor/infinix/X6882/proprietary/vendor/firmware/hdl_firmware_01.img:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/hdl_firmware_01.img \

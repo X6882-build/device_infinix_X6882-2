@@ -1332,7 +1332,8 @@ vendor/lib64/libaal_mtk.so
 vendor/lib64/libcomposer_ext.so
 vendor/lib64/libged.so
 vendor/lib64/libgpu_aux.so
-vendor/lib64/libgpud.so
+vendor/lib64/libgpud.so|1690229134bc97381b0f149430f8c2ae08ec5aad
+vendor/lib64/libmtk_mali_user.so|c1d70c49b1064d4d947602e18f39699ba1a1ae8a
 vendor/lib64/libgralloc_extra.so
 vendor/lib64/libgralloc_metadata.so
 vendor/lib64/libgralloctypes_mtk.so
@@ -1372,7 +1373,7 @@ vendor/etc/ft8725_fhdp_dsi_vdo_txd_boe_120hz_x6882_cust_color.xml
 vendor/lib64/mt6789/arm.graphics-V1-ndk_platform.so;SYMLINK=vendor/lib64/arm.graphics-V1-ndk_platform.so
 
 # Display (Mali) - from XT2513-1_KANSAS_OPENLA_15_V1VK35.22-125_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC
-vendor/lib64/egl/mt6835/libGLES_mali.so:vendor/lib64/egl/mt6789/libGLES_mali.so;SYMLINK=vendor/lib64/egl/libGLES_mali.so|0d7ee65504a0bedc798b900cbb96f41b6b88b038
+vendor/lib64/egl/mt6835/libGLES_mali.so:vendor/lib64/egl/mt6789/libGLES_mali.so;SYMLINK=vendor/lib64/egl/libGLES_mali.so|4959f0740dc422f877e19fb22b324ed894edcfaa
 vendor/lib64/hw/mt6835/vulkan.mali.so:vendor/lib64/hw/mt6789/vulkan.mali.so;SYMLINK=vendor/lib64/hw/vulkan.mali.so|a85b914d28400ecf0e9532840e57e844cc13739a
 vendor/etc/gralloc/cam.xml|f6cb02f33dd9f1aadb0a829281ad488729ea2106
 vendor/etc/gralloc/dpu.xml|5be2bc6cd7c0ca4de485db54f0e06ccb9f57ab0c

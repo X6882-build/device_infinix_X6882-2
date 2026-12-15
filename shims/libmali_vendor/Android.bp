@@ -1,0 +1,28 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_library_shared {
+    name: "libmali_vendor",
+    vendor: true,
+    compile_multilib: "both",
+    srcs: [
+        "libmali_vendor.c",
+        "libmali_vendor_cxx.cpp",
+        "libmali_vendor_aidl.cpp",
+        "libmali_vendor_streams.cpp",
+    ],
+    local_include_dirs: ["include"],
+    cflags: [
+        "-O2",
+        "-fvisibility=hidden",
+        "-Wall",
+        "-Wno-unused-parameter",
+    ],
+    cppflags: [
+        "-std=c++17",
+        "-fno-exceptions",
+    ],
+    version_script: "libmali_vendor.map",
+    shared_libs: [
+        "liblog",
+    ],
+}
