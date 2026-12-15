@@ -20,6 +20,10 @@ cc_library_shared {
         "-std=c++17",
         "-fno-exceptions",
     ],
+    rtti: true,
+    ldflags: [
+        "-Wl,--undefined-version",
+    ],
     version_script: "libmali_vendor.map",
     shared_libs: [
         "liblog",
