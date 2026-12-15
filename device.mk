@@ -523,11 +523,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libmali_vendor
 
-# Touch firmware for recovery ramdisk
-PRODUCT_COPY_FILES += \
-    vendor/infinix/X6882/proprietary/vendor/firmware/hdl_firmware_01.img:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/hdl_firmware_01.img \
-    vendor/infinix/X6882/proprietary/vendor/firmware/focaltech_ts_fw_00.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech_ts_fw_00.bin
-
 # VINTF (kernel 6.12 uses FCM 202504 while vendor manifest is level 7)
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
