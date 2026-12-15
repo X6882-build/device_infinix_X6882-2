@@ -519,5 +519,10 @@ $(call soong_config_set_bool,wpa_supplicant_8,wifi_disable_multi_akm,true)
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
 
+# Touch firmware for recovery ramdisk
+PRODUCT_COPY_FILES += \
+    vendor/infinix/X6882/proprietary/vendor/firmware/hdl_firmware_01.img:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/hdl_firmware_01.img \
+    vendor/infinix/X6882/proprietary/vendor/firmware/focaltech_ts_fw_00.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech_ts_fw_00.bin
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/infinix/X6882/X6882-vendor.mk)
