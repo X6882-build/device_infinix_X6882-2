@@ -10,7 +10,6 @@ cc_library_shared {
         "libmali_vendor_aidl.cpp",
         "libmali_vendor_streams.cpp",
     ],
-    local_include_dirs: ["include"],
     cflags: [
         "-O2",
         "-fvisibility=hidden",
