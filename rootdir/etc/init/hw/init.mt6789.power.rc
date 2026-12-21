@@ -30,7 +30,6 @@ on init
     # Set PELT multiplier to 2, which is equivalent to a 16ms half-life.
     write /proc/sys/kernel/sched_pelt_multiplier 2
 
-    write /sys/devices/platform/soc/11270000.ufshci/clkgate_enable 0
     write /proc/sys/kernel/sched_util_clamp_min_rt_default 0
 
    # Set teo as cpu idle governor
@@ -101,7 +100,6 @@ on property:sys.boot_completed=1
     swapon_all /vendor/etc/fstab.mt6789
     write /proc/sys/vm/swappiness 100
 
-    write /sys/devices/platform/soc/11270000.ufshci/clkgate_enable 1
     write /proc/sys/kernel/sched_migration_cost_ns 200000
 
     # restore boot perf. tune
