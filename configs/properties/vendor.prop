@@ -97,9 +97,6 @@ ro.vendor.mtk_widevine_drm_l1_support=1
 persist.vendor.connsys.fm_chipid=mt6631_6635
 ro.vendor.fm.platform=mt6631_6635
 
-# FUSE passthrough
-persist.sys.fuse.passthrough.enable=true
-
 # Gatekeeper
 ro.hardware.gatekeeper=trustonic
 
@@ -157,10 +154,8 @@ ro.vendor.keymaster_version=5.0
 ro.vendor.transsion.backlight_12bit=1
 
 # Media
-debug.stagefright.c2inputsurface=-1
 media.c2.dmabuf.padding=3072
 media.c2.hal.selection=aidl
-media.stagefright.thumbnail.prefer_hw_codecs=true
 ro.vendor.iomanager.support=1
 ro.vendor.mtk.c2.vdec.fmt.support.level=1
 ro.vendor.mtk_video_hevc_enc_support=1
