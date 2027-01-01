@@ -29,8 +29,7 @@ BUILD_FINGERPRINT := Infinix/X6882-OP/Infinix-X6882:14/UP1A.231005.007/260710V16
 # Time
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
 
-# Maintainer Name
+# Infinity flags
+INFINITY_BUILD_TYPE := OFFICIAL
 INFINITY_MAINTAINER := "jvaswb"
-
-# Whether Including Google Apps
 WITH_GAPPS := false
